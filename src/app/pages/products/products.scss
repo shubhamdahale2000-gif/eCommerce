@@ -1,0 +1,49 @@
+.products-page {
+  padding: 16px;
+  background-color: #f5f6f8;
+  min-height: calc(100vh - 56px); // adjust if navbar height differs
+}
+
+.page-header {
+  position: sticky;
+  top: 56px; // SAME height as navbar
+  z-index: 10;
+  background: linear-gradient(135deg, #82aaeb, #0f172a);
+  color: #fff;
+  padding: 16px 24px;
+
+  h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 600;
+  }
+
+  .subtitle {
+    margin: 4px 0 0;
+    font-size: 13px;
+    opacity: 0.8;
+  }
+}
+
+.table-container {
+  max-height: calc(100vh - 170px); // navbar + page header height
+  overflow-y: auto;
+  background: #fff;
+}
+
+table {
+  margin-bottom: 0;
+}
+
+thead th {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+
+  background-color: #0f172a;
+  color: #fff;
+
+  font-size: 15px;
+  text-transform: uppercase;
+}
+

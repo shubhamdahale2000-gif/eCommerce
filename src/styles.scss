@@ -1,1 +1,44 @@
+
 /* You can add global styles to this file, and also import other style files */
+@import 'ngx-toastr/toastr';
+
+/* App background */
+.app-page {
+  // padding: 1rem 1.5rem;
+  background: #f4f6f9;
+  min-height: calc(100vh - 56px); // navbar height
+}
+
+/* Page header */
+.page-header {
+  position: sticky;
+  top: 56px; // navbar height
+  z-index: 100;
+  background: white;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #dee2e6;
+}
+
+/* Page title */
+.page-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+/* Content card */
+.page-card {
+  margin-top: 1rem;
+  background: white;
+  padding: 1rem;
+  border-radius: 6px;
+}
+
+/* Sticky table header */
+// .table thead th {
+//   position: sticky;
+//   top: 120px; // navbar + page header
+//   background: #212529;
+//   color: white;
+//   z-index: 50;
+// }
+
